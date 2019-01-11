@@ -12,4 +12,4 @@ Plan za narednu verziju:
 
 Trenutni izgled igre slot : 
 ![No file](https://raw.githubusercontent.com/MATF-RS19/RS003-casino/master/ScreanShot/slot.png)
-
+![No file](https://raw.githubusercontent.com/MATF-RS19/RS003-casino/master/ScreanShot/manja_veca.png)
