@@ -10,3 +10,6 @@ Plan za narednu verziju:
 * Napraviti logiku i gui za igru "black-jack".
 * Dodatno srediti gui za slot i igru manja-veca.
 
+Trenutni izgled igre slot : 
+![No file](https://raw.githubusercontent.com/MATF-RS19/RS003-casino/master/ScreanShot/slot.png)
+
